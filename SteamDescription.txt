@@ -21,6 +21,9 @@ Click the [b]Storage[/b] button on the main button bar. In the mod settings it c
 [*]The number next to an item is how many are on the map.
 [/list]
 
+[h2]With Adaptive Storage Framework (optional)[/h2]
+If [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359]Adaptive Storage Framework[/url] is installed, its Contents and Storage group tabs fold the stacks of one item into a single row with the total and mass; click the row to show the stacks. Rows are sorted by category, with a divider per category. ASF is not required: without it this part simply stays off. It can be turned off in the mod settings.
+
 [h2]Notes[/h2][list]
 [*]Tested on RimWorld 1.7.
 [*]Safe to add to or remove from an existing save.

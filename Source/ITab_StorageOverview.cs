@@ -51,7 +51,9 @@ namespace StorageOverview
                 def.inspectorTabs.Add(typeof(ITab_StorageOverview));
                 def.inspectorTabsResolved.Add(tab);
             }
-            new Harmony("ifchen0.storageoverview").PatchAll(typeof(StorageOverviewStartup).Assembly);
+            var harmony = new Harmony("ifchen0.storageoverview");
+            harmony.PatchAll(typeof(StorageOverviewStartup).Assembly);
+            AsfContentsGrouping.TryPatch(harmony);
             StorageOverviewMod.ApplyEntryPoint();
         }
     }

@@ -14,7 +14,11 @@ namespace StorageOverview
         {
             base.ExposeData();
             Scribe_Values.Look(ref openFromInspectTab, "openFromInspectTab", false);
+            Scribe_Values.Look(ref groupAsfContents, "groupAsfContents", true);
         }
+
+        /// <summary>Fold stacks of one item in Adaptive Storage Framework's Contents tab.</summary>
+        public bool groupAsfContents = true;
     }
 
     public class StorageOverviewMod : Mod
@@ -40,6 +44,12 @@ namespace StorageOverview
             if (listing.RadioButton("StorageOverview_OpenFromInspectTab".Translate(), Settings.openFromInspectTab))
             {
                 Settings.openFromInspectTab = true;
+            }
+            if (ModsConfig.IsActive("adaptive.storage.framework"))
+            {
+                listing.Gap();
+                listing.CheckboxLabeled("StorageOverview_SettingGroupAsf".Translate(), ref Settings.groupAsfContents,
+                    "StorageOverview_SettingGroupAsfTip".Translate());
             }
             listing.End();
             ApplyEntryPoint();

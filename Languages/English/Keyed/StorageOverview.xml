@@ -20,4 +20,8 @@
   <StorageOverview_OpenFromInspectTab>The leftmost "Overview" tab of a selected stockpile or storage building</StorageOverview_OpenFromInspectTab>
   <StorageOverview_MergeItemsOnly>Merge by item filters only</StorageOverview_MergeItemsOnly>
   <StorageOverview_MergeItemsOnlyTip>Only item and special filters are compared, so storages with different priority, hit points or quality are merged too, for changing the items of similar storages together. These three may differ inside one column, so showing and changing them, and copying and pasting settings, are disabled while this is on.</StorageOverview_MergeItemsOnlyTip>
+  <StorageOverview_StackCount>({0} stacks)</StorageOverview_StackCount>
+  <StorageOverview_Uncategorized>Other</StorageOverview_Uncategorized>
+  <StorageOverview_SettingGroupAsf>Group the Adaptive Storage Framework Contents tab by item</StorageOverview_SettingGroupAsf>
+  <StorageOverview_SettingGroupAsfTip>Stacks of the same item fold into one row showing the total; click the row to show the stacks. Rows are sorted by category with a divider per category.</StorageOverview_SettingGroupAsfTip>
 </LanguageData>

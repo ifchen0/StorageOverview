@@ -20,4 +20,8 @@
   <StorageOverview_OpenFromInspectTab>選取倉庫區或儲存建築時，最左邊的「總覽」分頁</StorageOverview_OpenFromInspectTab>
   <StorageOverview_MergeItemsOnly>合併時只比對物品設定</StorageOverview_MergeItemsOnly>
   <StorageOverview_MergeItemsOnlyTip>只比對物品勾選和特殊篩選，優先度、耐久度、品質不同的倉庫也會合併成一欄，方便一次調整同一類倉庫的物品設定。同一欄裡這三項可能不同，所以它們的顯示和調整、以及複製和貼上設定會暫時停用。</StorageOverview_MergeItemsOnlyTip>
+  <StorageOverview_StackCount>（{0}堆）</StorageOverview_StackCount>
+  <StorageOverview_Uncategorized>其他</StorageOverview_Uncategorized>
+  <StorageOverview_SettingGroupAsf>Adaptive Storage Framework的內容物分頁依物品合併</StorageOverview_SettingGroupAsf>
+  <StorageOverview_SettingGroupAsfTip>同一種物品的堆疊合併成一列並顯示總數，點擊該列展開各堆疊。各列依分類排序，每個分類之間有分隔線。</StorageOverview_SettingGroupAsfTip>
 </LanguageData>
